@@ -1,2 +1,0 @@
-# pageconomia
-pagina cultura emprendedora
