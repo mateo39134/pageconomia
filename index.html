@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Pro | Mateo</title>
+    <!-- Enlace al CSS externo -->
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>EDUCA PROG</h1>
+        <p>Elegancia, profesionalismo, tecnología y educación en un solo lugar</p>
+
+        <!-- BOTONES A SECCIONES INTERNAS -->
+        <div class="btn-group">
+         <a href="seccion1.html" class="btn-primary">Invertir</a>
+         <a href="interessimple.html" class="btn-primary">Interes simple</a>
+         <a href="seccion3.html" class="btn-primary">Interes compuesto</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE INFORMACIÓN -->
+    <section class="info-section">
+        <div class="info-card">
+            <h3>Sobre Nosotros</h3>
+            <p>Somos un equipo apasionado por la tecnología y a través de la programación queremos enseñar diversos temas.
+        </div>
+        <div class="info-card">
+            <h3>Tema Actual</h3>
+            <p>Queremos en este caso enseñar cultura emprededora.</p>
+        </div>
+    </section>
+
+    <!-- ENLACES EXTERNOS -->
+    <section class="external-links">
+        <h2>Conoce Más</h2>
+        <a href="https://github.com/" target="_blank" class="btn-external">GitHub</a>
+        <a href="https://www.instagram.com/_rmthiago/" target="_blank" class="btn-external">Thiago Romero</a>
+        <a href="https://www.instagram.com/mateo.cardzo/" target="_blank" class="btn-external">Cardozo Mateo</a>
+    </section>
+
+    <script>
+        // Animación de entrada progresiva
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.btn-primary, .info-card').forEach((el, i) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    el.style.transition = 'all 0.6s ease';
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, i * 150);
+            });
+
+            // Placeholder para navegación futura
+            document.querySelectorAll('[data-section]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const section = btn.getAttribute('data-section');
+                    alert(`Redirigiendo a ${section.toUpperCase()}... (próximamente)`);
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
